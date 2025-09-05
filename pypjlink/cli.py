@@ -8,7 +8,7 @@ try:
 except ImportError:
     from configparser import (
         NoSectionError,
-        SafeConfigParser as ConfigParser
+        ConfigParser
     )
 
 from getpass import getpass
